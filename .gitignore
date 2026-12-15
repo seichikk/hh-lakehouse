@@ -1,0 +1,10 @@
+.venv/
+.tools/
+/data/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+spark-warehouse/
+metastore_db/
+derby.log
+warehouse/bronze/vacancies/data/
