@@ -1,0 +1,7 @@
+{
+ "bronze: csv -> iceberg (pyiceberg)": 1.3555032500007655,
+ "silver: bronze -> spark (pyiceberg + arrow)": 1.4722289580022334,
+ "silver: отбор, типы, проверки, запись (spark + pyiceberg)": 3.554910958002438,
+ "gold: стеки и медианы, порог 30 (spark + pyiceberg)": 2.0469258750017616,
+ "gold: пересчёт с порогом 10 и overwrite (spark + pyiceberg)": 0.7675434170014341
+}
